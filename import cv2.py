@@ -27,7 +27,11 @@ async def send_about(message: Message):
 
 @dp.message(Command("contacts"))
 async def send_contacts(message: Message):
-    await message.answer("Мои контакты: 8(999)324-12-32")
+    await message.answer(
+        "Мои контакты:8 (922) 123-32-23\n"
+        "GitHub: https://github.com/username/NovikovDS\n"
+        "Email: primer@mail.ru"
+    )
 
 @dp.message()
 async def unknown(message: Message):
