@@ -3,7 +3,7 @@ from aiogram import Bot, Dispatcher
 from aiogram.filters import Command
 from aiogram.types import Message
 
-API_TOKEN = '9240081937:AAEKYrSMnHDfGxV-IQMcYmjLn3oxqBC16XA'
+API_TOKEN = 'ТОКЕН_ИЗ_BOTFATHER'
 
 bot = Bot(token=API_TOKEN)
 dp = Dispatcher()
